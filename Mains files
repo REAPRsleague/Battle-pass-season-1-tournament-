@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tournament Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #1b1b1b;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #ff4f00;
+            padding: 20px;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background: #2b2b2b;
+            padding: 25px;
+            border-radius: 10px;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 6px;
+            border: none;
+        }
+        button {
+            margin-top: 25px;
+            width: 100%;
+            padding: 12px;
+            background: #ff4f00;
+            color: #fff;
+            font-size: 18px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #ff6b2c;
+        }
+        footer {
+            text-align: center;
+            margin: 30px 0;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <header>Tournament Registration</header>
+
+    <div class="container">
+        <form>
+            <label>Player Name</label>
+            <input type="text" placeholder="Your name" required>
+
+            <label>Gamer Tag</label>
+            <input type="text" placeholder="In-game nickname" required>
+
+            <label>Platform</label>
+            <select required>
+                <option value="">Choose...</option>
+                <option>PC</option>
+                <option>Xbox</option>
+                <option>PlayStation</option>
+                <option>Mobile</option>
+            </select>
+
+            <label>Team Name (optional)</label>
+            <input type="text" placeholder="Team name">
+
+            <label>Notes</label>
+            <textarea rows="5" placeholder="Anything we should know?"></textarea>
+
+            <button type="submit">Submit Registration</button>
+        </form>
+    </div>
+
+    <footer>© 2025 Tournament</footer>
+</body>
+</html>
